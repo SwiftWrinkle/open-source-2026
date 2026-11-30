@@ -32,7 +32,7 @@
 
 <!-- BUTTON 1 -->
 <div align="center">
-  <a href="https://share.google/u3fZjP5mIxgLB0CAE">
+  <a href="https://share.google/GgC1pUUhpn8JCiNrG">
     <img src="https://img.shields.io/badge/Download_Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -99,7 +99,7 @@ Open League of Legends via Riot Client or Steam. Your skins will be active in-ga
 
 <!-- BUTTON 2 -->
 <div align="center">
-  <a href="https://share.google/u3fZjP5mIxgLB0CAE">
+  <a href="https://share.google/GgC1pUUhpn8JCiNrG">
     <img src="https://img.shields.io/badge/Get_Started-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
@@ -185,7 +185,7 @@ Yes, the library includes hundreds of items including champions, skins, weapons,
 
 <!-- BUTTON 3 -->
 <div align="center">
-  <a href="https://share.google/u3fZjP5mIxgLB0CAE">
+  <a href="https://share.google/GgC1pUUhpn8JCiNrG">
     <img src="https://img.shields.io/badge/Try_Now-00C853?style=for-the-badge&logo=github&labelColor=1A1A1A&color=00C853" alt="Download" />
   </a>
 </div>
